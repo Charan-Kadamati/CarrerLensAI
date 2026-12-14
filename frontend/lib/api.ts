@@ -11,7 +11,7 @@ import type {
   SampleDataResponse,
 } from "@/types/analysis";
 
-const RAW_API_URL = process.env.NEXT_PUBLIC_API_URL || "http://localhost:8000";
+const RAW_API_URL = process.env.NEXT_PUBLIC_API_URL?.trim() || "";
 export const API_BASE_URL = RAW_API_URL.replace(/\/+$/, "");
 
 export class ApiClientError extends Error {
@@ -66,7 +66,7 @@ async function parseErrorResponse(res: Response): Promise<never> {
 }
 
 export async function fetchHealth(): Promise<HealthResponse> {
-  const res = await fetch(`${API_BASE_URL}/health`, {
+  const res = await fetch(`${API_BASE_URL}/api/health`, {
     method: "GET",
     cache: "no-store",
   });

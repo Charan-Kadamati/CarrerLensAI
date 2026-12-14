@@ -34,12 +34,13 @@ def request(method: str, path: str, **kwargs: Any) -> httpx.Response:
 def test_health_endpoint_does_not_expose_secrets(monkeypatch) -> None:
     monkeypatch.setenv("LLM_PROVIDER", "none")
     monkeypatch.setenv("GEMINI_API_KEY", "super-secret-value")
-    resp = request("GET", "/health")
-    assert resp.status_code == 200
-    body = resp.json()
-    assert body["status"] == "ok"
-    assert "rule_based" in body["available_modes"]
-    assert "super-secret-value" not in resp.text
+    for path in ("/health", "/api/health"):
+        resp = request("GET", path)
+        assert resp.status_code == 200
+        body = resp.json()
+        assert body["status"] == "ok"
+        assert "rule_based" in body["available_modes"]
+        assert "super-secret-value" not in resp.text
 
 
 def test_sample_endpoint() -> None:

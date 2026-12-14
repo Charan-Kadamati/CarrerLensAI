@@ -73,6 +73,7 @@ async def _read_upload_bounded(upload: UploadFile, max_bytes: int) -> bytes:
 
 
 @router.get("/health", response_model=HealthResponse, tags=["System"])
+@router.get("/api/health", response_model=HealthResponse, tags=["System"])
 def health_check() -> HealthResponse:
     """Return service health and available analysis modes without exposing secrets."""
     caps = get_provider_capabilities()
