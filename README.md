@@ -1,70 +1,146 @@
-# 🔍 CareerLens AI — AI Resume & Job Description Analyzer
+# 🔍 CareerLens AI
 
-**Understand Your Resume. Bridge Your Skill Gaps.**
+### AI-Powered Resume & Job Description Analyzer
 
-CareerLens AI is a full-stack candidate self-improvement platform that analyzes a resume against one or multiple target job descriptions to surface verified skill matches with resume evidence, missing required and preferred skills, qualification/experience comparisons, transparent **Skill Coverage**, interactive resume highlighting, and a weekly learning roadmap.
+CareerLens AI is a full-stack AI application that analyzes resumes against job descriptions, identifies skill gaps, provides evidence-based skill matching, and generates personalized learning roadmaps.
 
-> 🛡️ **Ethical Scope:** CareerLens AI is designed strictly as a **candidate self-improvement tool**, not an automated hiring, candidate-ranking, or black-box ATS prediction system.
+Built with **Next.js, FastAPI, Python, and Generative AI**, the platform helps candidates understand their job readiness through transparent and actionable insights.
+
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![Gemini](https://img.shields.io/badge/Google_Gemini-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
+
+## 🌐 Live Demo
+
+**[Launch CareerLens AI](YOUR_VERCEL_URL)**
+
+> Try the rule-based analysis mode without an API key.
 
 ---
 
-## 📸 Website Previews
+## 📸 Application Preview
 
-| Landing Page (`1440×900`) | Single-Role Results (`1440×900`) |
+| Landing Page | Analysis Dashboard |
 | :---: | :---: |
-| ![CareerLens AI Landing Page](docs/screenshots/landing-desktop.png) | ![CareerLens AI Results Dashboard](docs/screenshots/results-desktop.png) |
+| ![Landing](docs/screenshots/landing-desktop.png) | ![Dashboard](docs/screenshots/results-desktop.png) |
 
-| Multi-Role Comparison (`1440×900`) | Mobile Responsive View (`390×844`) |
+| Multi-Role Comparison | Mobile Experience |
 | :---: | :---: |
-| ![CareerLens AI Multi-Role Comparison](docs/screenshots/multi-role-desktop.png) | ![CareerLens AI Mobile Results](docs/screenshots/results-mobile.png) |
+| ![Comparison](docs/screenshots/multi-role-desktop.png) | ![Mobile](docs/screenshots/results-mobile.png) |
 
 ---
 
 ## ✨ Key Features
 
-- 📄 **Multi-Format In-Memory Resume Parsing**: Drag-and-drop upload for **PDF**, **DOCX** (paragraphs + tables), and **TXT** files (up to 3 MB), plus manual text pasting. Rejects empty, oversized, corrupted, unsupported, password-protected, and image-only scanned PDFs with clear recovery guidance (no heavyweight OCR bloat, zero disk persistence).
-- 🔄 **Persistent Workspace Across Navigation**: Uploaded files, extracted text, job descriptions, comparison selections, and analysis reports stay intact in memory when navigating between **Overview** and **Workspace**.
-- 💼 **Rich Job Description Workspace**: Job title, optional company name, character counter, clear action, and 5 built-in sample role presets (**AI Engineer**, **Software Developer**, **Data Analyst**, **Backend Developer**, **Machine Learning Engineer**).
-- 🧭 **Multi-Role Comparison Mode**: Evaluate one resume side-by-side against 2–4 roles simultaneously and automatically pinpoint high-leverage missing skills that unlock multiple roles at once.
-- ⚡ **Dual Analysis Modes + Fast BYOK AI Assistant**:
-  - **Rule-Based Demo Mode (Default, Free / No API Key)**: Deterministic skill extraction, alias normalization (`JS` → `JavaScript`, `Postgres` → `PostgreSQL`, `ML` → `Machine Learning`, `RESTful API` → `REST API`), boundary-safe matching (`Java` ≠ `JavaScript`, `Node.js` ≠ `JS`), evidence quotes, and template roadmaps.
-  - **AI-Powered Mode & Floating AI Assistant Bubble**: Supports Google Gemini (`ThinkingConfig(thinking_budget=0)` for rapid structured JSON), Anthropic Claude, and OpenAI ChatGPT with automatic provider/model detection from session API keys, native async execution, PII redaction, prompt-injection delimiters, explicit consent, and graceful fallback on failure.
-- 🎯 **Interactive Evidence & Action Plan**:
-  - **Transparent Skill Coverage**: Deterministic formula `(matched required skills / total unique required skills) × 100` (`Unavailable` when zero required skills exist).
-  - **Skill Category Radar & Domain Filter**: Inspect alignment across Languages, Frameworks, Databases, AI & ML, Cloud, DevOps, and Dev Tools.
-  - **Resume Evidence Highlighter**: Highlights matched skill phrases directly inside your extracted resume text.
-  - **Interactive Learning Roadmap Checklist**: Week-by-week progress persisted in `localStorage` with `roadmap.md`, JSON export, copy JSON, and printable report support.
-- 📊 **Interactive Next.js Dashboard + Streamlit Companion**: Modern dark/light Next.js App Router frontend plus a standalone Streamlit app (`streamlit_app.py`) sharing the exact same Python analysis core.
+- 📄 **Resume Parsing** — Extract text from PDF, DOCX, and TXT files.
+- 🎯 **Skill Gap Analysis** — Identify matched, missing, required, and preferred skills.
+- 🤖 **AI-Powered Insights** — Integrate Google Gemini, OpenAI, and Anthropic Claude.
+- ⚡ **Free Analysis Mode** — Perform deterministic analysis without external AI APIs.
+- 📊 **Multi-Role Comparison** — Compare a resume against up to four job roles.
+- 🔍 **Evidence-Based Matching** — Highlight matching skills directly within resume content.
+- 🗺️ **Personalized Roadmap** — Generate weekly learning plans with progress tracking.
+- 💬 **AI Career Assistant** — Receive context-aware career and skill-development guidance.
+- 📥 **Report Export** — Download JSON reports, Markdown roadmaps, and printable results.
+- 📱 **Responsive Interface** — Interactive dashboards with dark and light themes.
 
 ---
 
-## 🛠️ Technology Stack
+## 🛠️ Tech Stack
 
-- **Frontend**: Next.js 16 (App Router), React 19, TypeScript, Tailwind CSS v4, shadcn-style UI primitives, Lucide React, Recharts
-- **Backend**: Python 3.14, FastAPI, Pydantic v2, PyPDF, python-docx, python-multipart, httpx, `google-genai`, pytest
-- **Companion UI**: Streamlit (`requirements-streamlit.txt`, isolated from Vercel backend dependencies)
-- **QA & CI**: GitHub Actions workflow running `pytest`, `tsc --noEmit`, `eslint`, and Playwright E2E across desktop & mobile viewports
-- **Deployment Target**: Two independent Vercel projects connected to one GitHub repository (Next.js frontend + FastAPI Python Fluid Compute backend)
+| Layer | Technologies |
+|---|---|
+| Frontend | Next.js, React, TypeScript |
+| Styling | Tailwind CSS, Lucide React |
+| Backend | Python, FastAPI, Pydantic |
+| Generative AI | Google Gemini, OpenAI, Anthropic Claude |
+| Document Processing | PyPDF, python-docx |
+| Data Visualization | Recharts |
+| Alternative UI | Streamlit |
+| Testing | Pytest, Playwright, ESLint |
+| CI/CD | GitHub Actions |
+| Deployment | Vercel |
 
 ---
 
-## 🏗️ Architecture Diagram
+## 🏗️ System Architecture
 
 ```mermaid
-flowchart LR
-    U[Next.js Frontend] -->|HTTP / Multipart| API[FastAPI backend/app.py]
-    ST[Streamlit App streamlit_app.py] -->|Shared Python Services| ORCH[Analyzer Orchestrator]
-    API --> ROUTES[Routes backend/routes/analysis.py]
-    ROUTES --> PARSER[Document Parser]
-    ROUTES --> ORCH
-    ORCH --> EXT[Skill & Requirement Extractor]
-    ORCH --> MATCH[Deterministic Skill Coverage & Matcher]
-    ORCH --> LLM[Configurable LLM Service]
-    LLM --> GENAI[Google GenAI / OpenAI-Compatible]
-    MATCH --> PYD[Pydantic v2 Validation]
-    LLM --> PYD
-    PYD -->|Structured JSON| ROUTES
+flowchart TD
+    A[User] --> B[Next.js Frontend]
+    B -->|REST API| C[FastAPI Backend]
+
+    C --> D[Resume Parser]
+    D --> E[Skill Extraction]
+
+    C --> F[Job Description Analysis]
+    E --> G[Analysis Engine]
+    F --> G
+
+    G --> H[Rule-Based Skill Matcher]
+    G --> I[LLM Integration]
+
+    I --> J[Gemini / OpenAI / Claude]
+
+    H --> K[Structured JSON Response]
+    I --> K
+
+    K --> L[Interactive Dashboard]
+    L --> M[Skill Gaps and Evidence]
+    L --> N[Learning Roadmap]
+    L --> O[Multi-Role Comparison]
 ```
+
+---
+
+## 🧠 How It Works
+
+1. Upload a resume or paste resume text.
+2. Enter a target job description.
+3. Extract and normalize technical skills and job requirements.
+4. Compare resume skills against required and preferred skills.
+5. Generate structured analysis with supporting resume evidence.
+6. Visualize skill coverage, missing skills, and personalized recommendations.
+
+### Skill Coverage Formula
+
+$$
+\text{Skill Coverage} =
+\frac{\text{Matched Required Skills}}
+{\text{Total Unique Required Skills}}
+\times 100
+$$
+
+### Example Analysis
+
+| Metric | Result |
+|---|---|
+| Target Role | AI Engineer |
+| Required Skills | 13 |
+| Matched Skills | 12 |
+| Skill Coverage | 92.3% |
+| Missing Skill | CI/CD |
+
+Based on the bundled synthetic sample resume and job description.
+
+> Skill Coverage measures documented skill alignment, not hiring probability or ATS ranking.
+
+---
+
+## ⚙️ Engineering Highlights
+
+- Deterministic skill extraction with alias normalization and boundary-aware matching.
+- Modular FastAPI architecture with reusable Python analysis services.
+- Structured LLM responses validated using Pydantic schemas.
+- Asynchronous AI integration with graceful rule-based fallback.
+- Shared analysis engine across Next.js and Streamlit interfaces.
+- In-memory document processing without persistent resume storage.
+- Prompt-injection safeguards, PII redaction, and explicit AI-processing consent.
+- Automated backend, frontend, and end-to-end testing through GitHub Actions.
 
 ---
 
@@ -72,54 +148,91 @@ flowchart LR
 
 ```text
 careerlens-ai/
-├── .github/workflows/        # CI pipeline (pytest, tsc, eslint, Playwright E2E)
 ├── frontend/
-│   ├── app/                  # Next.js App Router pages (/, /analyze)
+│   ├── app/
 │   ├── components/
-│   │   ├── ai/               # Floating AI Assistant bubble & session context
-│   │   ├── dashboard/        # Results dashboard, multi-role comparison, charts, highlighter
-│   │   ├── landing/          # Interactive role explorer & FAQ accordion
-│   │   ├── layout/           # Responsive navbar & footer
-│   │   ├── ui/               # Reusable accessible UI primitives
-│   │   └── workspace/        # Resume uploader & job description input panel
-│   ├── hooks/                # Theme synchronization hook
-│   ├── lib/                  # Typed API client & formatting helpers
-│   ├── tests/e2e/            # Playwright desktop & mobile E2E suite
-│   ├── types/                # TypeScript interfaces matching Pydantic schemas
-│   ├── public/               # Static assets
-│   ├── package.json
-│   └── .env.example
+│   ├── hooks/
+│   ├── lib/
+│   ├── types/
+│   └── tests/
 ├── backend/
-│   ├── app.py                # FastAPI entrypoint (Vercel + Uvicorn)
-│   ├── routes/               # /health, /api/sample, /api/extract-resume, /api/analyze, /api/analyze-file, /api/compare-roles, /api/chat
-│   ├── services/             # document_parser, skill_extractor, skill_matcher, llm_service, analyzer
-│   ├── schemas/              # Pydantic v2 models
-│   ├── prompts/              # Modular injection-resistant prompt templates
-│   ├── data/                 # Curated skill catalog & synthetic sample datasets
-│   ├── tests/                # Pytest unit & ASGI integration tests
-│   ├── requirements.txt      # Production Vercel backend dependencies
-│   ├── requirements-dev.txt  # Test dependencies (pytest)
-│   ├── vercel.json           # Fluid Compute & bundle exclusions
-│   └── .env.example
-├── samples/                  # Synthetic sample resume (TXT, PDF, DOCX), sample JD, sample output
+│   ├── app.py
+│   ├── routes/
+│   ├── services/
+│   ├── schemas/
+│   ├── prompts/
+│   ├── data/
+│   └── tests/
 ├── docs/
-│   ├── screenshots/          # Captured desktop & mobile UI previews
-│   ├── ARCHITECTURE.md
-│   ├── API.md
-│   ├── DEPLOYMENT.md
-│   └── INTERVIEW_GUIDE.md
+├── samples/
+├── .github/workflows/
 ├── streamlit_app.py
-├── requirements-streamlit.txt
-├── .gitignore
 ├── LICENSE
 └── README.md
 ```
 
 ---
 
-## Environment Variables
+## 🚀 Getting Started
 
-### Backend (`backend/.env`)
+### Prerequisites
+
+- Python
+- Node.js and npm
+- Git
+- AI API key (optional)
+
+### 1. Clone the Repository
+
+```bash
+git clone YOUR_GITHUB_REPOSITORY_URL
+cd careerlens-ai
+```
+
+### 2. Start the Backend
+
+```bash
+python -m venv .venv
+```
+
+Activate the virtual environment:
+
+```bash
+# Windows PowerShell
+.\.venv\Scripts\Activate.ps1
+
+# macOS / Linux
+source .venv/bin/activate
+```
+
+```bash
+pip install -r backend/requirements.txt
+cd backend
+uvicorn app:app --reload --port 8000
+```
+
+### 3. Start the Frontend
+
+Open a separate terminal from the project root:
+
+```bash
+cd frontend
+npm install
+npm run dev
+```
+
+| Service | URL |
+|---|---|
+| Frontend | http://localhost:3000 |
+| Backend | http://localhost:8000 |
+| Swagger API Docs | http://localhost:8000/docs |
+
+---
+
+## 🔑 Environment Variables
+
+### Backend — `backend/.env`
+
 ```env
 LLM_PROVIDER=none
 GEMINI_API_KEY=
@@ -128,150 +241,103 @@ OPENAI_COMPAT_BASE_URL=
 OPENAI_COMPAT_API_KEY=
 OPENAI_COMPAT_MODEL=
 ALLOWED_ORIGINS=http://localhost:3000
-MAX_FILE_SIZE_BYTES=3145728
-MAX_TEXT_LENGTH=40000
-LLM_TIMEOUT_SECONDS=30
 ```
 
-### Frontend (`frontend/.env.local`)
+### Frontend — `frontend/.env.local`
+
 ```env
 NEXT_PUBLIC_API_URL=http://localhost:8000
 ```
 
----
-
-## Local Setup & Execution
-
-### 1. FastAPI Backend
-```bash
-python -m venv .venv
-# Windows PowerShell:
-.\.venv\Scripts\Activate.ps1
-# macOS / Linux:
-# source .venv/bin/activate
-
-pip install -r backend/requirements.txt -r backend/requirements-dev.txt
-cd backend
-uvicorn app:app --reload --port 8000
-```
-- Swagger UI: `http://127.0.0.1:8000/docs`
-- Health check: `http://127.0.0.1:8000/health`
-
-### 2. Next.js Frontend
-```bash
-cd frontend
-npm install
-npm run dev
-```
-Open `http://localhost:3000` in your browser.
-
-### 3. Streamlit Companion App
-```bash
-pip install -r requirements-streamlit.txt
-streamlit run streamlit_app.py
-```
+The default rule-based mode works without an AI API key.
 
 ---
 
-## 🧪 Running Tests & Quality Checks
+## 🔌 REST API
+
+| Method | Endpoint | Description |
+|---|---|---|
+| GET | `/health` | Backend health check |
+| GET | `/api/sample` | Sample resume and job descriptions |
+| POST | `/api/extract-resume` | Extract resume text |
+| POST | `/api/analyze` | Analyze resume and job description |
+| POST | `/api/analyze-file` | Upload and analyze resume |
+| POST | `/api/compare-roles` | Compare multiple job roles |
+| POST | `/api/chat` | AI career assistant |
+
+Full API documentation: [API Reference](docs/API.md)
+
+---
+
+## 🧪 Testing & Quality Assurance
+
+- **32 backend tests** — Unit and API integration testing.
+- **8 Playwright E2E tests** — Desktop and mobile workflows.
+- TypeScript type checking and ESLint validation.
+- Automated CI pipeline using GitHub Actions.
 
 ```bash
-# Backend unit + ASGI API tests (32 tests)
-.\.venv\Scripts\python.exe -m pytest backend/tests -v
+# Backend tests — from project root
+pip install -r backend/requirements-dev.txt
+python -m pytest backend/tests -v
 
-# Frontend TypeScript, ESLint, and production build
+# Frontend quality checks
 cd frontend
 npx tsc --noEmit
 npm run lint
 npm run build
 
-# End-to-End Playwright visual & functional suite (8 tests: desktop & mobile)
+# End-to-end tests
 npx playwright test
 ```
 
 ---
 
-## 🔌 API Endpoints
+## ▲ Deployment
 
-| Method | Path | Description |
-| :--- | :--- | :--- |
-| `GET` | `/health` | Service health and available modes (no secrets exposed) |
-| `GET` | `/api/sample` | Synthetic sample resume and 5 sample job descriptions |
-| `POST` | `/api/extract-resume` | In-memory PDF, DOCX, or TXT text extraction |
-| `POST` | `/api/analyze` | JSON analysis of resume text vs. job description |
-| `POST` | `/api/analyze-file` | Multipart upload + end-to-end analysis |
-| `POST` | `/api/compare-roles` | Multi-role side-by-side comparison & shared gaps |
-| `POST` | `/api/chat` | Context-grounded AI coaching chat endpoint |
+The application supports Vercel deployment with independently configured Next.js frontend and FastAPI backend services.
 
-See [docs/API.md](docs/API.md) for full request/response contracts and error codes.
+| Service | Platform |
+|---|---|
+| Next.js Frontend | Vercel |
+| FastAPI Backend | Vercel |
+
+See the [Deployment Guide](docs/DEPLOYMENT.md) for configuration instructions.
 
 ---
 
-## Sample Input & Actual Generated Output
+## 🔒 Privacy & Responsible AI
 
-- **Sample Resume**: [samples/sample_resume_ai_engineer.txt](samples/sample_resume_ai_engineer.txt) (also bundled as `.pdf` and `.docx`)
-- **Sample Job Description**: [samples/sample_jd_ai_engineer.txt](samples/sample_jd_ai_engineer.txt)
+- Resume files are processed in memory.
+- Personal information is masked before optional external AI processing.
+- External AI analysis requires user consent.
+- File validation, upload limits, and restricted CORS are implemented.
+- Rule-based analysis is available without external AI services.
 
-Excerpt of actual generated output from [samples/sample_output_ai_engineer.json](samples/sample_output_ai_engineer.json):
-
-```json
-{
-  "analysis_mode": "rule_based",
-  "job_title": "AI Engineer",
-  "company_name": "NovaMind AI (Sample)",
-  "skill_coverage": {
-    "percentage": 92.3,
-    "available": true,
-    "matched_count": 12,
-    "required_count": 13,
-    "formula": "(12 / 13) × 100 = 92.3%",
-    "label": "Skill Coverage"
-  },
-  "missing_skills": ["CI/CD"],
-  "preferred_skill_matches": [
-    {
-      "skill": "TypeScript",
-      "evidence": "Developed React and TypeScript dashboard components consuming REST API endpoints."
-    }
-  ]
-}
-```
+CareerLens AI is a candidate self-improvement platform, not an automated hiring or candidate-ranking system.
 
 ---
 
-## ▲ Vercel Deployment Instructions
+## 📚 Documentation
 
-CareerLens AI deploys as **two separate Vercel projects** from the same GitHub repository:
-
-1. **Backend Project**: Root Directory `backend`, Framework Preset `FastAPI`, entrypoint `app.py`. Set `LLM_PROVIDER=none` (or configure `gemini`) and `ALLOWED_ORIGINS` to your deployed frontend URL.
-2. **Frontend Project**: Root Directory `frontend`, Framework Preset `Next.js`. Set `NEXT_PUBLIC_API_URL` to your deployed backend URL.
-
-See [docs/DEPLOYMENT.md](docs/DEPLOYMENT.md) for complete step-by-step instructions.
+- [System Architecture](docs/ARCHITECTURE.md)
+- [API Reference](docs/API.md)
+- [Deployment Guide](docs/DEPLOYMENT.md)
+- [Sample Analysis Output](samples/sample_output_ai_engineer.json)
 
 ---
 
-## 🔒 Privacy & Security Considerations
+## 👨‍💻 Author
 
-- **No Persistent Resume Storage**: Uploaded files are processed solely in memory via `io.BytesIO` and discarded after the request returns.
-- **PII Redaction & Consent Gate**: Before any optional external LLM call, emails, phone numbers, and profile URLs are masked (`redact_pii_for_llm`), and explicit user consent (`ai_consent=true`) is enforced server-side.
-- **Prompt-Injection Defenses**: Documents are enclosed in `<untrusted_resume_text>` and `<untrusted_job_description>` delimiters with explicit instructions to ignore embedded directives.
-- **Upload & Abuse Safeguards**: 3 MB file size cap, strict extension/magic-header checks, bounded upload streaming, text length limits, LLM timeouts, and restricted CORS (`ALLOWED_ORIGINS`).
+**K.V.M. Sri Charan**
 
----
+B.Tech Student | AI/ML & Full-Stack Development
 
-## 📌 Known Limitations & Future Improvements
-
-### Known Limitations
-- **Curated Dictionary Scope (Demo Mode)**: Rule-based mode detects skills registered in `backend/data/skills_catalog.py`; uncommon or domain-specific tools require AI mode or catalog expansion.
-- **No OCR for Scanned PDFs**: Image-only PDFs without extractable text are rejected with guidance to paste text manually rather than bundling heavy OCR dependencies.
-- **Browser-Memory Sessions**: Refreshing the browser clears results (use **Export -> Download JSON**, **Export roadmap.md**, or **Print Report** to save a copy).
-
-### Future Improvements
-- Expanded skill taxonomy and optional local embedding similarity scoring as a transparent secondary signal.
-- Support for comparing custom pasted job descriptions side-by-side inside Multi-Role Comparison mode.
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](YOUR_GITHUB_PROFILE_URL)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](YOUR_LINKEDIN_URL)
 
 ---
 
 ## 📄 License
 
-Licensed under the [MIT License](LICENSE).
+This project is licensed under the [MIT License](LICENSE).
