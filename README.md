@@ -34,12 +34,6 @@ A full-stack AI application that compares resumes against job descriptions, iden
   <img src="docs/screenshots/multi-role-desktop.png" alt="Multi-Role Comparison Dashboard" width="100%" />
 </p>
 
-### 📱 Mobile Experience
-
-<p align="center">
-  <img src="docs/screenshots/results-mobile.png" alt="Mobile Responsive Dashboard" width="280" />
-</p>
-
 ## ✨ Key Features
 
 - **Resume parsing:** PDF, DOCX and TXT support with in-memory processing.
