@@ -1,0 +1,63 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 5 0 R >> >> >>
+endobj
+4 0 obj
+<< /Length 2209 >>
+stream
+BT
+/F1 10 Tf
+50 760 Td
+14 TL
+(AARAV MEHTA) Tj
+T* (Bengaluru, India | aarav.mehta.sample@example.com | github.com/aarav-sample) Tj
+T* (SUMMARY) Tj
+T* (Early-career AI and Python developer with hands-on project experience building document processing pipelines, RESTful APIs, and machine learning prototypes.) Tj
+T* (EDUCATION) Tj
+T* (B.Tech in Computer Science and Engineering ? Sample Institute of Technology \(2021 - 2025\)) Tj
+T* (Relevant Coursework: Data Structures, Databases, Machine Learning, Natural Language Processing) Tj
+T* (EXPERIENCE) Tj
+T* (AI Engineering Intern ? Horizon Analytics Labs \(May 2024 - Aug 2024, 4 months\)) Tj
+T* (- Built a Python and FastAPI microservice to parse PDF reports and extract structured insights.) Tj
+T* (- Reduced manual document review time by 35% using PostgreSQL storage and automated validation with Pydantic.) Tj
+T* (- Collaborated with senior engineers via Git and GitHub pull requests, adding pytest unit tests for parsing edge cases.) Tj
+T* (Software Development Intern ? CloudBridge Systems \(Dec 2023 - Feb 2024, 3 months\)) Tj
+T* (- Developed React and TypeScript dashboard components consuming REST API endpoints.) Tj
+T* (- Assisted with SQL query optimization and basic Docker local setups.) Tj
+T* (PROJECTS) Tj
+T* (1. DocuQuery ? Document Q&A System) Tj
+T* (- Built a Retrieval-Augmented Generation \(RAG\) prototype using Python, LangChain, and Gemini API with strict source citations.) Tj
+T* (- Implemented PDF text extraction with PyPDF and input validation to reject oversized or empty files.) Tj
+T* (2. ChurnPredictor ? Customer Retention Model) Tj
+T* (- Trained scikit-learn classification models on tabular customer behavior data using Pandas and NumPy.) Tj
+T* (- Deployed a Streamlit demo dashboard for interactive threshold testing.) Tj
+T* (TECHNICAL SKILLS) Tj
+T* (Languages: Python, SQL, JavaScript, TypeScript) Tj
+T* (Frameworks & Libraries: FastAPI, React, Pydantic, Scikit-learn, Pandas, NumPy, LangChain, Streamlit) Tj
+T* (AI / ML: Machine Learning, Natural Language Processing, Large Language Models, RAG, Prompt Engineering, Gemini API) Tj
+T* (Databases & Tools: PostgreSQL, Git, Pytest, Docker \(basic local usage\), REST API) Tj
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000241 00000 n 
+0000002501 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+2571
+%%EOF

@@ -1,0 +1,29 @@
+Role: Junior / Associate AI Engineer
+Company: NovaMind AI (Sample)
+
+About the Role:
+We are looking for an AI Engineer to build reliable LLM-powered workflows, document intelligence APIs, and evaluation pipelines.
+
+Required Skills:
+- Strong proficiency in Python and SQL
+- Hands-on experience building backend APIs with FastAPI and Pydantic
+- Practical experience with Large Language Models (LLMs), Prompt Engineering, and RAG
+- Experience with PostgreSQL and writing automated tests using Pytest
+- Familiarity with Docker and CI/CD (GitHub Actions) for shipping production services
+- Version control with Git
+
+Preferred Skills:
+- Experience with AWS or Google Cloud (GCP)
+- Exposure to Redis caching or TypeScript / Next.js frontend integration
+- Knowledge of MLOps evaluation and observability
+
+Qualifications:
+- Bachelor's degree (B.Tech / B.E. / B.S.) in Computer Science, AI, or a related engineering field
+
+Experience Requirements:
+- 0 to 2 years of hands-on AI engineering, internship, or production project experience building LLM or ML applications.
+
+Responsibilities:
+- Design structured JSON LLM pipelines with prompt-injection safeguards and fallback handling.
+- Build fast, stateless document extraction and validation endpoints.
+- Partner with frontend engineers to deliver transparent, user-friendly AI features.

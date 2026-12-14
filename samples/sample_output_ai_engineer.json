@@ -1,0 +1,235 @@
+{
+  "analysis_mode": "rule_based",
+  "provider": "rule_based",
+  "model": null,
+  "job_title": "AI Engineer",
+  "company_name": "NovaMind AI (Sample)",
+  "resume_summary": {
+    "technical_skills": [
+      "Python",
+      "JavaScript",
+      "TypeScript",
+      "SQL",
+      "FastAPI",
+      "React",
+      "Streamlit",
+      "Pydantic",
+      "REST API",
+      "PostgreSQL",
+      "Machine Learning",
+      "Natural Language Processing",
+      "Large Language Models",
+      "Prompt Engineering",
+      "RAG",
+      "Scikit-learn",
+      "Pandas",
+      "NumPy",
+      "LangChain",
+      "Docker",
+      "Git",
+      "Pytest",
+      "Gemini API"
+    ],
+    "qualifications": [
+      "B.Tech in Computer Science and Engineering — Sample Institute of Technology (2021 - 2025)"
+    ],
+    "experience": [
+      "AI Engineering Intern — Horizon Analytics Labs (May 2024 - Aug 2024, 4 months)",
+      "Software Development Intern — CloudBridge Systems (Dec 2023 - Feb 2024, 3 months)"
+    ],
+    "projects": [
+      "DocuQuery — Document Q&A System",
+      "ChurnPredictor — Customer Retention Model"
+    ]
+  },
+  "job_requirements": {
+    "required_skills": [
+      "Python",
+      "SQL",
+      "FastAPI",
+      "Pydantic",
+      "PostgreSQL",
+      "Machine Learning",
+      "Large Language Models",
+      "Prompt Engineering",
+      "RAG",
+      "Docker",
+      "CI/CD",
+      "Git",
+      "Pytest"
+    ],
+    "preferred_skills": [
+      "TypeScript",
+      "Next.js",
+      "Redis",
+      "AWS",
+      "Google Cloud",
+      "MLOps"
+    ],
+    "qualifications": [
+      "Bachelor's degree (B.Tech / B.E. / B.S.) in Computer Science, AI, or a related engineering field"
+    ],
+    "experience_requirements": [
+      "0 to 2 years of hands-on AI engineering, internship, or production project experience building LLM or ML applications."
+    ]
+  },
+  "skill_coverage": {
+    "percentage": 92.3,
+    "available": true,
+    "matched_count": 12,
+    "required_count": 13,
+    "formula": "(12 / 13) × 100 = 92.3%",
+    "label": "Skill Coverage"
+  },
+  "matching_skills": [
+    {
+      "skill": "Python",
+      "evidence": "Early-career AI and Python developer with hands-on project experience building document processing pipelines, RESTful APIs, and machine learning prototypes.",
+      "matched_via": null
+    },
+    {
+      "skill": "SQL",
+      "evidence": "Assisted with SQL query optimization and basic Docker local setups.",
+      "matched_via": null
+    },
+    {
+      "skill": "FastAPI",
+      "evidence": "Built a Python and FastAPI microservice to parse PDF reports and extract structured insights.",
+      "matched_via": null
+    },
+    {
+      "skill": "Pydantic",
+      "evidence": "Reduced manual document review time by 35% using PostgreSQL storage and automated validation with Pydantic.",
+      "matched_via": null
+    },
+    {
+      "skill": "PostgreSQL",
+      "evidence": "Reduced manual document review time by 35% using PostgreSQL storage and automated validation with Pydantic.",
+      "matched_via": null
+    },
+    {
+      "skill": "Machine Learning",
+      "evidence": "Early-career AI and Python developer with hands-on project experience building document processing pipelines, RESTful APIs, and machine learning prototypes.",
+      "matched_via": null
+    },
+    {
+      "skill": "Large Language Models",
+      "evidence": "AI / ML: Machine Learning, Natural Language Processing, Large Language Models, RAG, Prompt Engineering, Gemini API",
+      "matched_via": null
+    },
+    {
+      "skill": "Prompt Engineering",
+      "evidence": "AI / ML: Machine Learning, Natural Language Processing, Large Language Models, RAG, Prompt Engineering, Gemini API",
+      "matched_via": null
+    },
+    {
+      "skill": "RAG",
+      "evidence": "Built a Retrieval-Augmented Generation (RAG) prototype using Python, LangChain, and Gemini API with strict source citations.",
+      "matched_via": null
+    },
+    {
+      "skill": "Docker",
+      "evidence": "Assisted with SQL query optimization and basic Docker local setups.",
+      "matched_via": null
+    },
+    {
+      "skill": "Git",
+      "evidence": "Collaborated with senior engineers via Git and GitHub pull requests, adding pytest unit tests for parsing edge cases.",
+      "matched_via": null
+    },
+    {
+      "skill": "Pytest",
+      "evidence": "Collaborated with senior engineers via Git and GitHub pull requests, adding pytest unit tests for parsing edge cases.",
+      "matched_via": null
+    }
+  ],
+  "missing_skills": [
+    "CI/CD"
+  ],
+  "preferred_skill_matches": [
+    {
+      "skill": "TypeScript",
+      "evidence": "Developed React and TypeScript dashboard components consuming REST API endpoints."
+    }
+  ],
+  "missing_preferred_skills": [
+    "Next.js",
+    "Redis",
+    "AWS",
+    "Google Cloud",
+    "MLOps"
+  ],
+  "qualification_analysis": [
+    {
+      "requirement": "Bachelor's degree (B.Tech / B.E. / B.S.) in Computer Science, AI, or a related engineering field",
+      "status": "matched",
+      "evidence": "B.Tech in Computer Science and Engineering — Sample Institute of Technology (2021 - 2025)"
+    }
+  ],
+  "experience_analysis": [
+    {
+      "requirement": "0 to 2 years of hands-on AI engineering, internship, or production project experience building LLM or ML applications.",
+      "status": "matched",
+      "evidence": "AI Engineering Intern — Horizon Analytics Labs (May 2024 - Aug 2024, 4 months); Software Development Intern — CloudBridge Systems (Dec 2023 - Feb 2024, 3 months); Projects: DocuQuery — Document Q&A System"
+    }
+  ],
+  "recommendations": [
+    {
+      "skill": "CI/CD",
+      "priority": "High",
+      "action": "Automate linting, unit tests, and deployments with GitHub Actions.",
+      "reason": "Listed as a required skill for AI Engineer, not currently evidenced in your resume."
+    },
+    {
+      "skill": "Next.js",
+      "priority": "Low",
+      "action": "Build an App Router Next.js application with server/client components.",
+      "reason": "Preferred bonus skill for AI Engineer that can strengthen your profile."
+    },
+    {
+      "skill": "Redis",
+      "priority": "Low",
+      "action": "Implement caching, rate limiting, and pub/sub patterns using Redis.",
+      "reason": "Preferred bonus skill for AI Engineer that can strengthen your profile."
+    },
+    {
+      "skill": "AWS",
+      "priority": "Low",
+      "action": "Deploy and secure cloud workloads using AWS compute, storage, and IAM.",
+      "reason": "Preferred bonus skill for AI Engineer that can strengthen your profile."
+    }
+  ],
+  "learning_roadmap": [
+    {
+      "week": 1,
+      "topic": "CI/CD Fundamentals & Applied Practice",
+      "task": "Automate linting, unit tests, and deployments with GitHub Actions.",
+      "target_skill": "CI/CD"
+    },
+    {
+      "week": 2,
+      "topic": "Next.js Fundamentals & Applied Practice",
+      "task": "Build an App Router Next.js application with server/client components.",
+      "target_skill": "Next.js"
+    },
+    {
+      "week": 3,
+      "topic": "Redis Fundamentals & Applied Practice",
+      "task": "Implement caching, rate limiting, and pub/sub patterns using Redis.",
+      "target_skill": "Redis"
+    }
+  ],
+  "resume_improvements": [
+    {
+      "section": "Skills & Learning Proof",
+      "suggestion": "Only add missing skills (CI/CD) after building and verifying hands-on projects with them—never list unpracticed tools.",
+      "rationale": "Honest, project-backed skills build credibility during technical interviews."
+    }
+  ],
+  "limitations": [
+    "Rule-based demo mode uses deterministic dictionary matching and alias normalization rather than deep semantic LLM reasoning.",
+    "Niche domain tools or implicit experience outside the curated skill catalog may not be detected automatically.",
+    "Skill Coverage reflects keyword alignment against extracted required skills and is NOT an official ATS score or hiring prediction."
+  ],
+  "privacy_notice": "Documents are processed in memory and are not permanently stored."
+}

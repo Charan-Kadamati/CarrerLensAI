@@ -1,0 +1,34 @@
+AARAV MEHTA
+Bengaluru, India | aarav.mehta.sample@example.com | github.com/aarav-sample
+
+SUMMARY
+Early-career AI and Python developer with hands-on project experience building document processing pipelines, RESTful APIs, and machine learning prototypes.
+
+EDUCATION
+B.Tech in Computer Science and Engineering — Sample Institute of Technology (2021 - 2025)
+Relevant Coursework: Data Structures, Databases, Machine Learning, Natural Language Processing
+
+EXPERIENCE
+AI Engineering Intern — Horizon Analytics Labs (May 2024 - Aug 2024, 4 months)
+- Built a Python and FastAPI microservice to parse PDF reports and extract structured insights.
+- Reduced manual document review time by 35% using PostgreSQL storage and automated validation with Pydantic.
+- Collaborated with senior engineers via Git and GitHub pull requests, adding pytest unit tests for parsing edge cases.
+
+Software Development Intern — CloudBridge Systems (Dec 2023 - Feb 2024, 3 months)
+- Developed React and TypeScript dashboard components consuming REST API endpoints.
+- Assisted with SQL query optimization and basic Docker local setups.
+
+PROJECTS
+1. DocuQuery — Document Q&A System
+- Built a Retrieval-Augmented Generation (RAG) prototype using Python, LangChain, and Gemini API with strict source citations.
+- Implemented PDF text extraction with PyPDF and input validation to reject oversized or empty files.
+
+2. ChurnPredictor — Customer Retention Model
+- Trained scikit-learn classification models on tabular customer behavior data using Pandas and NumPy.
+- Deployed a Streamlit demo dashboard for interactive threshold testing.
+
+TECHNICAL SKILLS
+Languages: Python, SQL, JavaScript, TypeScript
+Frameworks & Libraries: FastAPI, React, Pydantic, Scikit-learn, Pandas, NumPy, LangChain, Streamlit
+AI / ML: Machine Learning, Natural Language Processing, Large Language Models, RAG, Prompt Engineering, Gemini API
+Databases & Tools: PostgreSQL, Git, Pytest, Docker (basic local usage), REST API
